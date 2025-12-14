@@ -1,0 +1,18 @@
+Program started
+Input number: 1
+Input string: 1
+Input number: 1
+Input number out of range: 1
+Input number out of range: 1
+Input number out of range: 1
+Input number out of range: 1
+Program started
+Program started
+Program started
+Input number: 1
+Input string: h1
+Input number: 100
+Input number: 100
+Pipe added: h1
+Pipe added (ID=1)
+Input number: 3
